@@ -10,13 +10,13 @@ Generally, there are no specific version requirements for the package. The follo
 
 ```python
 conda install pytorch==2.1.2 torchvision==0.16.2 pytorch-cuda=12.1 -c pytorch -c nvidia
-pip install pyyaml matplotlib scipy scikit-learn hdbscan rarfile unrar # use pip when conda environment is activated
+pip3 install pyyaml matplotlib scipy scikit-learn hdbscan rarfile unrar # use pip3 when conda environment is activated
 ```
 
-For your reference, Python 3.6+, and PyTorch 1.13.0–2.2 have been tested on Linux. We also provide a `requirements.txt` file in the GitHub repository, exported with conda, listing the specific package versions used in this project's development, in case you need it,
+For your reference, Python 3.6+, and PyTorch 1.13.0–2.2 have been tested on Linux. We also provide a `environment.yaml` file in the GitHub repository, exported with conda, listing the specific package versions used in this project's development, in case you need it,
 
 ```sh
-pip install -r requirements.txt # Use pip when the conda environment is activated
+conda create --name torchenv --file environment.yaml
 ```
 
 Note that for the `unrar` package, you may need to install it in your system, if the error comes for EdgeCase backdoor attack, for example,
@@ -26,9 +26,9 @@ sudo apt install unrar # for Ubuntu
 sudo brew install unrar # for macOS
 ```
 
-## Recommended Hardware
+## Recommended Hardwares
 
-CPU-intensive, GPU memory-intensive and FP32 operation-heavy hardware configurations are recommended for the benchmark experiment. Specifically, a machine with a total CPU configuration of 16+ cores (e.g., Intel Xeon(R) Gold 6226R, Platinum 8352V, 8377C, AMD EPYC 7T83), 60GB+ memory, and GPUs with 24GB+ memory each with good FP32 performance (e.g., NVIDIA 3090, A40, 4090, L20, L40s, L40) is ideal. These configurations ensure the experiment runs efficiently on a single machine.
+CPU-intensive, GPU memory-intensive, and FP32 operation-heavy hardware configurations are recommended for the benchmark experiment. Specifically, a machine with a total CPU configuration of 16+ cores (e.g., Intel Xeon(R) Gold 6226R, Platinum 8352V, 8377C, AMD EPYC 7T83), 60GB+ memory, and GPUs with 24GB+ memory each with good FP32 performance (e.g., NVIDIA 3090, A40, 4090, L20, L40s, L40) is ideal. These configurations ensure the experiment runs efficiently on a single machine.
 
 ### Simple Usage
 
